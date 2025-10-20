@@ -1,0 +1,109 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  background-color: #0b0b14;
+  overflow: hidden; /* loại scroll ngoài cùng */
+}
+
+
+.visual-wrapper {
+  display: flex;              /* đặt 2 components cạnh nhau */
+  width: 100%;                /* chiếm toàn chiều ngang */
+  height: 100vh;              /* toàn màn hình */
+  overflow: hidden;           /* tránh tràn */
+}
+
+/* ==========================
+   Left components: Visual
+========================== */
+.left-visual-container {
+  width: 50%;                       /* Chiếm nửa trang web */
+  min-height: 100vh;                /* Chiều cao toàn màn hình */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;          /* Căn giữa dọc */
+  align-items: center;              /* Căn giữa ngang */
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  color: #f3e8ff;
+  text-align: center;
+  padding: 20px 30px;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.left-visual-container:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.left-visual-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.left-visual-description {
+  font-size: 1rem;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+/* ==========================
+   Right components: Predict
+========================== */
+.right-visual-container {
+  width: 50%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  color: #f3e8ff;
+  text-align: center;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.right-visual-container:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.right-visual-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.visual-description {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+/* ==========================
+   Loading Spinner
+========================== */
+.chart-spinner {
+  width: 60px;
+  height: 60px;
+  border: 6px solid rgba(255, 255, 255, 0.2);
+  border-top-color: #d8b4fe; /* Màu cùng tông chữ */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+/* Hiệu ứng quay spinner */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,10 @@
+pip install gdown
+uvicron
+fastapi
+transformers
+torch
+pymongo
+npm install react-router-dom
+axios
+recharts
+react-spinners
